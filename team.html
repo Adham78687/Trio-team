@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Team</title>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Playfair+Display:ital,wght@0,400;0,700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #FDFCF9; --text-main: #1A1A1A; --text-muted: #555555;
+            --line-color: rgba(0, 0, 0, 0.1); --brand-gradient: linear-gradient(135deg, #7b2cbf, #4361ee); 
+            --font-en-serif: 'Playfair Display', serif; --font-ar-serif: 'Amiri', serif;
+            --font-sans: 'Inter', sans-serif; transition: all 150ms ease-in-out;
+        }
+        [data-theme="dark"] {
+            --bg-color: #0D0D0F; --text-main: #FDFCF9; --text-muted: #A0A0A0;
+            --line-color: rgba(255, 255, 255, 0.1);
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { background-color: var(--bg-color); color: var(--text-main); font-family: var(--font-en-serif); line-height: 1.6; }
+        .ar-text { display: none; font-family: var(--font-ar-serif); }
+        body.lang-ar { direction: rtl; }
+        body.lang-ar .en-text { display: none; }
+        body.lang-ar .ar-text { display: inline-block; }
+        nav { display: flex; justify-content: space-between; align-items: center; padding: 2rem 5%; border-bottom: 1px solid var(--line-color); }
+        .logo-text { font-size: 2.5rem; font-family: var(--font-ar-serif); background: var(--brand-gradient); -webkit-background-clip: text; -webkit-text-fill-color: transparent; font-weight: 700; }
+        .controls button { background: none; border: 1px solid var(--line-color); color: var(--text-main); padding: 0.6rem 1.2rem; cursor: pointer; margin-inline-start: 10px; }
+        .hero { padding: 6rem 5%; border-bottom: 1px solid var(--line-color); text-align: center;}
+        .hero h1 { font-size: 2.5rem; font-weight: 400; margin-bottom: 2rem; }
+        .team-section { padding: 4rem 5%; text-align: center; }
+        .team-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; }
+        .member-card { padding: 1.5rem; transition: transform 0.3s; }
+        .member-card:hover { transform: translateY(-10px); }
+        .member-logo-box {
+            width: 180px; height: 180px; margin: 0 auto 1.5rem;
+            border: 1px solid var(--line-color); border-radius: 15px;
+            display: flex; align-items: center; justify-content: center;
+            overflow: hidden; background: #000;
+        }
+        .member-logo-box img { width: 100%; height: 100%; object-fit: contain; }
+        @media (max-width: 768px) { .team-grid { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body id="pageBody">
+    <nav>
+        <div class="logo-text">عمر</div>
+        <div class="controls">
+            <button onclick="document.body.classList.toggle('lang-ar')">AR/EN</button>
+            <button id="themeToggle">Mode</button>
+        </div>
+    </nav>
+
+    <main>
+        <header class="hero">
+            <h1>
+                <span class="en-text">Strategic Design.<br>Technical Precision.</span>
+                <span class="ar-text">تصميم استراتيجي.<br>دقة تقنية.</span>
+            </h1>
+        </header>
+
+        <section class="team-section">
+            <div class="team-grid">
+                <div class="member-card">
+                    <div class="member-logo-box">
+                        <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDL/2wBDAQkJCQwLDBgNDRgyIRwhMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjL/wAARCAHCAcIDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDBAIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqucpp6ot8p16ot4p7KlsASALAvAAHMBAAMBAQEBAAAAAAAAAAAAAQUCAwQABgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmqccpaM6KCg4SFhoeiiYqSk5SVlpeYmqccpaW6fr7+8/6--IMAGE-DATA-TRUNCATED--" alt="Eyad">
+                    </div>
+                    <h3>Eyad</h3>
+                    <p class="en-text">Graphic Designer</p>
+                    <p class="ar-text">مصمم جرافيك</p>
+                </div>
+                <div class="member-card">
+                    <div class="member-logo-box">
+                        <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDL/2wBDAQkJCQwLDBgNDRgyIRwhMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjL/wAARCAHCAcIDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDBAIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqucpp6ot8p16ot4p7KlsASALAvAAHMBAAMBAQEBAAAAAAAAAAAAAQUCAwQABgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmqccpaM6KCg4SFhoeiiYqSk5SVlpeYmqccpaW6fr7+8/6--IMAGE-DATA-TRUNCATED--" alt="Adham">
+                    </div>
+                    <h3>Adham</h3>
+                    <p class="en-text">Web Developer</p>
+                    <p class="ar-text">مطور ويب</p>
+                </div>
+                <div class="member-card">
+                    <div class="member-logo-box">
+                        <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDL/2wBDAQkJCQwLDBgNDRgyIRwhMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjL/wAARCAHCAcIDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDBAIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqucpp6ot8p16ot4p7KlsASALAvAAHMBAAMBAQEBAAAAAAAAAAAAAQUCAwQABgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmqccpaM6KCg4SFhoeiiYqSk5SVlpeYmqccpaW6fr7+8/6--IMAGE-DATA-TRUNCATED--" alt="Omar">
+                    </div>
+                    <h3>Omar</h3>
+                    <p class="en-text">Web Developer</p>
+                    <p class="ar-text">مطور ويب</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        document.getElementById('themeToggle').addEventListener('click', () => {
+            const current = document.documentElement.getAttribute('data-theme');
+            document.documentElement.setAttribute('data-theme', current === 'dark' ? 'light' : 'dark');
+        });
+    </script>
+</body>
+</html>
